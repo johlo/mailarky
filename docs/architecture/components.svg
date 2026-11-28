@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1519" height="1167" viewBox="0 0 1519 1167" font-family="'DejaVu Sans Mono', 'Menlo', 'Consolas', 'Liberation Mono', 'Courier New', monospace" font-size="14px">
   <defs>
-    <marker id="rb67a6954-arrow-7c83a0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <marker id="r76090d51-arrow-7c83a0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M 0 0 L 10 5 L 0 10 z" fill="#7c83a0"/>
     </marker>
   </defs>
@@ -63,61 +63,58 @@
   <path d="M315.5 1061 H579.5 a8 8 0 0 1 8 8 V1119 a8 8 0 0 1 -8 8 H315.5 a8 8 0 0 1 -8 -8 V1069 a8 8 0 0 1 8 -8 Z" fill="#eef0f7" stroke="#8a90a8"/>
   <text x="422.5" y="1089.4" fill="#1f2328" text-anchor="middle">Message database</text>
   <text x="422.5" y="1108.4" fill="#6e7781" text-anchor="middle">[Container: bbolt files]</text>
-  <g transform="translate(535.5 1075) scale(1.58333)">
-    <path d="M3 6.4 v11.2 a9 3.4 0 0 0 18 0 v-11.2 Z" fill="#d6d9e6" stroke="#57606a" stroke-width="1.1" stroke-linejoin="round"/>
-    <path d="M3 6.4 a9 3.4 0 0 1 18 0 a9 3.4 0 0 1 -18 0 Z" fill="#d6d9e6" stroke="#57606a" stroke-width="1.1" stroke-linejoin="round"/>
-    <path d="M3 11 a9 3.4 0 0 0 18 0" fill="none" stroke="#57606a" stroke-width="1.1" stroke-linejoin="round"/>
-    <path d="M3 15.6 a9 3.4 0 0 0 18 0" fill="none" stroke="#57606a" stroke-width="1.1" stroke-linejoin="round"/>
-  </g>
+  <svg x="535.5" y="1075" width="38" height="38" color="#57606a" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/>
+  </svg>
   <path d="M1316 808 H1471 a8 8 0 0 1 8 8 V866 a8 8 0 0 1 -8 8 H1316 a8 8 0 0 1 -8 -8 V816 a8 8 0 0 1 8 -8 Z" fill="#eef0f7" stroke="#8a90a8"/>
   <text x="1393.5" y="836.4" fill="#1f2328" text-anchor="middle">Webhook receiver</text>
   <text x="1393.5" y="855.4" fill="#6e7781" text-anchor="middle">[External system]</text>
-  <line x1="277" y1="106" x2="165" y2="307.5" stroke="#7c83a0" stroke-width="1.6" marker-end="url(#rb67a6954-arrow-7c83a0)"/>
+  <line x1="277" y1="106" x2="165" y2="307.5" stroke="#7c83a0" stroke-width="1.6" marker-end="url(#r76090d51-arrow-7c83a0)"/>
   <rect x="154.5" y="198.75" width="133" height="16" fill="#ffffff"/>
   <g font-size="12px">
   <text x="221" y="210.95" fill="#6e7781" text-anchor="middle">Sends mail [SMTP]</text>
   </g>
-  <line x1="348" y1="106" x2="447.5" y2="298" stroke="#7c83a0" stroke-width="1.6" marker-end="url(#rb67a6954-arrow-7c83a0)"/>
+  <line x1="348" y1="106" x2="447.5" y2="298" stroke="#7c83a0" stroke-width="1.6" marker-end="url(#r76090d51-arrow-7c83a0)"/>
   <rect x="327.75" y="194" width="140" height="16" fill="#ffffff"/>
   <g font-size="12px">
   <text x="397.75" y="206.2" fill="#6e7781" text-anchor="middle">Reads mail [IMAPS]</text>
   </g>
-  <line x1="725.5" y1="106" x2="725.5" y2="298" stroke="#7c83a0" stroke-width="1.6" marker-end="url(#rb67a6954-arrow-7c83a0)"/>
+  <line x1="725.5" y1="106" x2="725.5" y2="298" stroke="#7c83a0" stroke-width="1.6" marker-end="url(#r76090d51-arrow-7c83a0)"/>
   <rect x="583.5" y="194" width="284" height="16" fill="#ffffff"/>
   <g font-size="12px">
   <text x="725.5" y="206.2" fill="#6e7781" text-anchor="middle">Seeds, inspects, injects faults [HTTP]</text>
   </g>
-  <line x1="165" y1="411.5" x2="181.5" y2="569" stroke="#7c83a0" stroke-width="1.6" marker-end="url(#rb67a6954-arrow-7c83a0)"/>
+  <line x1="165" y1="411.5" x2="181.5" y2="569" stroke="#7c83a0" stroke-width="1.6" marker-end="url(#r76090d51-arrow-7c83a0)"/>
   <rect x="106.75" y="482.25" width="133" height="16" fill="#ffffff"/>
   <g font-size="12px">
   <text x="173.25" y="494.45" fill="#6e7781" text-anchor="middle">Routes AUTH first</text>
   </g>
-  <line x1="447.5" y1="421" x2="447.5" y2="517" stroke="#7c83a0" stroke-width="1.6" marker-end="url(#rb67a6954-arrow-7c83a0)"/>
+  <line x1="447.5" y1="421" x2="447.5" y2="517" stroke="#7c83a0" stroke-width="1.6" marker-end="url(#r76090d51-arrow-7c83a0)"/>
   <rect x="417" y="461" width="61" height="16" fill="#ffffff"/>
   <g font-size="12px">
   <text x="447.5" y="473.2" fill="#6e7781" text-anchor="middle">Logs in</text>
   </g>
-  <line x1="725.5" y1="421" x2="713.5" y2="569" stroke="#7c83a0" stroke-width="1.6" marker-end="url(#rb67a6954-arrow-7c83a0)"/>
+  <line x1="725.5" y1="421" x2="713.5" y2="569" stroke="#7c83a0" stroke-width="1.6" marker-end="url(#r76090d51-arrow-7c83a0)"/>
   <rect x="653" y="487" width="133" height="16" fill="#ffffff"/>
   <g font-size="12px">
   <text x="719.5" y="499.2" fill="#6e7781" text-anchor="middle">Resolves api_base</text>
   </g>
-  <line x1="447.5" y1="621" x2="447.5" y2="717" stroke="#7c83a0" stroke-width="1.6" marker-end="url(#rb67a6954-arrow-7c83a0)"/>
+  <line x1="447.5" y1="621" x2="447.5" y2="717" stroke="#7c83a0" stroke-width="1.6" marker-end="url(#r76090d51-arrow-7c83a0)"/>
   <rect x="388.5" y="661" width="118" height="16" fill="#ffffff"/>
   <g font-size="12px">
   <text x="447.5" y="673.2" fill="#6e7781" text-anchor="middle">Selects account</text>
   </g>
-  <line x1="762" y1="841" x2="906" y2="841" stroke="#7c83a0" stroke-width="1.6" marker-end="url(#rb67a6954-arrow-7c83a0)"/>
+  <line x1="762" y1="841" x2="906" y2="841" stroke="#7c83a0" stroke-width="1.6" marker-end="url(#r76090d51-arrow-7c83a0)"/>
   <rect x="785.5" y="833" width="97" height="16" fill="#ffffff"/>
   <g font-size="12px">
   <text x="834" y="845.2" fill="#6e7781" text-anchor="middle">Emits events</text>
   </g>
-  <line x1="338.5" y1="951" x2="447.5" y2="1061" stroke="#7c83a0" stroke-width="1.6" marker-end="url(#rb67a6954-arrow-7c83a0)"/>
+  <line x1="338.5" y1="951" x2="447.5" y2="1061" stroke="#7c83a0" stroke-width="1.6" marker-end="url(#r76090d51-arrow-7c83a0)"/>
   <rect x="330" y="998" width="126" height="16" fill="#ffffff"/>
   <g font-size="12px">
   <text x="393" y="1010.2" fill="#6e7781" text-anchor="middle">Persists [bbolt]</text>
   </g>
-  <line x1="1102" y1="841" x2="1308" y2="841" stroke="#7c83a0" stroke-width="1.6" marker-end="url(#rb67a6954-arrow-7c83a0)"/>
+  <line x1="1102" y1="841" x2="1308" y2="841" stroke="#7c83a0" stroke-width="1.6" marker-end="url(#r76090d51-arrow-7c83a0)"/>
   <rect x="1156.5" y="833" width="97" height="16" fill="#ffffff"/>
   <g font-size="12px">
   <text x="1205" y="845.2" fill="#6e7781" text-anchor="middle">Posts [HTTP]</text>

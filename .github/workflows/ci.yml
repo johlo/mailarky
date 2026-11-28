@@ -19,11 +19,11 @@ jobs:
           go-version-file: go.mod
       - run: make test
       - name: Check for known vulnerabilities
-        run: go run golang.org/x/vuln/cmd/govulncheck@v1.9.0 ./...
+        run: go run golang.org/x/vuln/cmd/govulncheck@v1.10.0 ./...
       - name: Check release configuration
         uses: goreleaser/goreleaser-action@a4f02ab5355a589de60d917a659ce617ed19b3de # v7.3.0
         with:
-          version: v2.20.2
+          version: v2.20.3
           args: check
       - run: docker compose --profile webmail up -d --build --wait --wait-timeout 60
       - name: SMTP, HTTP, TLS IMAP and fault isolation smoke test

@@ -61,7 +61,8 @@ The binary and Docker image report the release version and Git commit. The
 
 ## Validate packaging locally
 
-Install [GoReleaser v2.20.0](https://goreleaser.com/install/), then run:
+[Install GoReleaser](https://goreleaser.com/install/) at the version pinned in
+the [release workflow](../../.github/workflows/release.yml), then run:
 
 ```sh
 goreleaser check

@@ -1,5 +1,5 @@
-# Pin the upstream source: Alps does not publish an ARM64 release binary.
-ARG ALPS_REVISION=67848b4b1cac29a05d37e51a9914ef1d53e1b358
+# Build Alps v1.1.2 from source for ARM64 support.
+ARG ALPS_REVISION=cbb3307dbf7b25293b758ac84f167ad9921b52eb
 FROM --platform=$BUILDPLATFORM golang:1.27.4-alpine3.24@sha256:70bd7ddea8b6cbe5d6943cde279d6b67feb10cc924fb9100d1d8757c1575b280 AS builder
 RUN apk add --no-cache patch
 ARG ALPS_REVISION
