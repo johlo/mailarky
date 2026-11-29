@@ -1,8 +1,8 @@
 # <img src="internal/webmail/assets/logo.svg" alt="" width="40" height="40"> Mailarky
 
-**Test everything your application does with email, including what happens when things go wrong.**
+**Mailarky is a standards-compliant SMTP and IMAP server built for automated testing.** Test everything your application does with email, including what happens when things go wrong.
 
-Mailarky is an email server built for automated testing. Test how your application sends emails, receives messages, and synchronises mailboxes, without relying on external email providers.
+Test how your application sends emails, receives messages, and synchronises mailboxes, without relying on external email providers.
 
 Create test inboxes, populate them with messages, inspect outgoing emails, and simulate problems such as failed logins, rejected messages, rate limits, and dropped connections.
 
