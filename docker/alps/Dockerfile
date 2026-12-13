@@ -17,7 +17,7 @@ RUN --mount=type=cache,id=mailarky-go-mod,target=/go/pkg/mod \
     CGO_ENABLED=0 GOOS=$TARGETOS GOARCH=$TARGETARCH go build -trimpath -buildvcs=false \
     -ldflags="-s -w" -o /alps ./cmd/alps
 
-FROM alpine:3.24@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+FROM alpine:3.25@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
 ARG ALPS_REVISION
 LABEL org.opencontainers.image.title="Alps for Mailarky" \
       org.opencontainers.image.source="https://github.com/johlo/mailarky" \
