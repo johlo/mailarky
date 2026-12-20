@@ -1,4 +1,4 @@
-FROM --platform=$BUILDPLATFORM golang:1.27.4-alpine3.24@sha256:70bd7ddea8b6cbe5d6943cde279d6b67feb10cc924fb9100d1d8757c1575b280 AS builder
+FROM --platform=$BUILDPLATFORM golang:1.27.5-alpine3.24@sha256:73ccbb50bd7aee45389a12248d61e76f144a841429551fd6208201b535b09868 AS builder
 WORKDIR /src
 COPY go.mod go.sum ./
 RUN --mount=type=cache,id=mailarky-go-mod,target=/go/pkg/mod go mod download
@@ -14,7 +14,7 @@ RUN --mount=type=cache,id=mailarky-go-mod,target=/go/pkg/mod \
     -ldflags="-s -w -X github.com/johlo/mailarky/internal/sandbox.version=${VERSION} -X github.com/johlo/mailarky/internal/sandbox.revision=${REVISION}" \
     -o /mailarky ./cmd/mailarky
 
-FROM alpine:3.24@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+FROM alpine:3.25@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e
 ARG VERSION=devel
 ARG REVISION
 LABEL org.opencontainers.image.title="Mailarky" \
